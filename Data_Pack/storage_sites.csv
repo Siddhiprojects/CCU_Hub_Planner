@@ -1,0 +1,7 @@
+site_id,name,type,lat,lon,offshore,area_km2,thickness_m,porosity,storage_efficiency,co2_density_kg_m3,max_injection_mt_per_yr,injection_mmv_cost_usd_per_t,site_development_capex_musd
+S-ANK,Ankleshwar depleted oil field (Cambay basin),depleted_field,21.58,73.05,0,60,40,0.2,0.4,700,2.5,7,40
+S-MEH,Mehsana-Kalol oil fields (north Cambay),depleted_field,23.35,72.4,0,120,30,0.18,0.35,680,3.0,7,50
+S-CAM,"Cambay deep saline aquifer (onshore, Gulf of Khambhat)",saline_aquifer,22.2,72.65,0,900,60,0.18,0.02,650,4.0,9,80
+S-MHG,Mumbai High depleted field (offshore),depleted_field,19.4,71.35,1,1200,50,0.18,0.3,720,8.0,16,300
+S-SAU,"Saurashtra basalt (Deccan Traps, near Rajkot)",basalt,22.05,70.35,0,400,300,0.1,0.03,700,3.0,18,90
+S-DEC,Deccan basalt (Nashik-Igatpuri),basalt,19.8,73.6,0,600,400,0.08,0.03,700,4.0,18,110
